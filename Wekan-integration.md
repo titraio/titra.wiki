@@ -6,7 +6,12 @@ The built-in Wekan integration of titra enables you to plan your project tasks i
 
 ## How to enable and configure the Wekan integration in titra
 1. Enable the Wekan integration in titra
+[[/images/titra_enable_wekan_integration.png|alt=Enable Wekan integration]]
 2. Edit the project you want to link to a Wekan board
+[[/images/titra_edit_project.png|alt=Edit titra project]]
 3. Copy the "Export board" URL from Wekan
+[[/images/wekan_export_url.png|alt=Export Wekan board]]
 4. Paste the copied URL to the project Wekan integration field
+[[/images/titra_project_wekan_link.png|alt=Link titra project to Wekan]]
 5. Verify the Wekan integration works by searching for a card in the track time view
+[[/images/titra_track_time.png|alt=Verify Wekan integration]]
