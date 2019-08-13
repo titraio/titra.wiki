@@ -6,5 +6,5 @@ titra has been orginally designed for [sandstorm](https://sandstorm.io). Unfortu
 * [Deploying with Docker](deploying-with-docker)
 * [Wekan integration](Wekan-integration)
 ### Configuration
-* [Main User Settings](deploying-with-docker)
+* [User Settings](deploying-with-docker)
 ### Using Titra
