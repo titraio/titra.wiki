@@ -4,7 +4,9 @@ titra has been orginally designed for [sandstorm](https://sandstorm.io). Unfortu
 ## Documentation
 ### Installation
 * [Deploying with Docker](deploying-with-docker)
-* [Wekan integration](Wekan-integration)
+
 ### Configuration
 * [User Settings](deploying-with-docker)
+* [Wekan integration](Wekan-integration)
+
 ### Using Titra
