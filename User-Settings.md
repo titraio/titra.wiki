@@ -24,6 +24,8 @@ Select the "Logout", to logout and close the session.
 #### Theme
 Titra has a darkmode. Choose the mode you want.
 
-1. Auto detect (uses the mode of your operating system) check compatibility [here](https://caniuse.com/#feat=prefers-color-scheme)
+1. Auto detect 
 2. Light
 3. Dark
+
+###### Auto detect uses the mode of your operating system - check compatibility [here](https://caniuse.com/#feat=prefers-color-scheme)
