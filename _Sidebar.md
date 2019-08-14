@@ -1,4 +1,4 @@
-#### [Installation](https://github.com/faburem/titra/wiki/installation)
+#### Installation
 * [Deploying with Docker](https://github.com/faburem/titra/wiki/deploying-with-docker)
 
 ***
