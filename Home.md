@@ -7,7 +7,14 @@ titra has been orginally designed for [sandstorm](https://sandstorm.io). Unfortu
 
 ### Configuration
 * [Settings](settings)
-* [Wekan integration](Wekan-integration)
+    * [User profile](https://github.com/faburem/titra/wiki/Settings#user-profil)
+    * [User interface](https://github.com/faburem/titra/wiki/Settings#user-interface)
+    * [Time tracking](https://github.com/faburem/titra/wiki/Settings#time-tracking)
+    * [Global settings ](https://github.com/faburem/titra/wiki/Settings#global-setting)
+    * [Integrations](https://github.com/faburem/titra/wiki/Settings#integrations)
+    * [Wekan integration](Wekan-integration)
+    * [Titra changelog](https://github.com/faburem/titra/wiki/Settings#titra-changelog)
+   
 
 ### Using Titra
 * [My first Project](Your-first-Project) WIP
