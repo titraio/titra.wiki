@@ -80,7 +80,7 @@ Description for Siwapp integration follows.
 
 ***
 
-#Titra changelog
+# Titra changelog
 Informs about the latest changes and latest developments
 
 ![changelog_Titra](https://user-images.githubusercontent.com/53935160/63020352-32543380-be9e-11e9-9773-849e5e8d7b1e.png)
