@@ -66,6 +66,8 @@ With this setting you can regulate the number of decimal places for time values.
 
 for example:  2 = .00 [450.00h] and 4 = .0000 [450.0000h]
 
+***
+
 # Integrations
 
 ![Integrations_Titra](https://user-images.githubusercontent.com/53935160/63019402-8873a780-be9b-11e9-942e-93943dbca1bb.png)
@@ -75,3 +77,10 @@ for example:  2 = .00 [450.00h] and 4 = .0000 [450.0000h]
 
 ### Siwapp 
 Description for Siwapp integration follows.
+
+***
+
+#Titra changelog
+Informs about the latest changes and latest developments
+
+![changelog_Titra](https://user-images.githubusercontent.com/53935160/63020352-32543380-be9e-11e9-9773-849e5e8d7b1e.png)
