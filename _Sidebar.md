@@ -10,3 +10,4 @@
 * [Titra changelog](https://github.com/faburem/titra/wiki/Settings#titra-changelog)
 ***
 #### Using Titra
+* [Your first Project](https://github.com/faburem/titra/wiki/Your-first-Project)
