@@ -1,4 +1,5 @@
 #### visit us on [titra.io](https://titra.io/)
+# ![titra logo](public/favicons/favicon-32x32.png) titra
 #### Installation
 * [Deploying with Docker](https://github.com/faburem/titra/wiki/deploying-with-docker)
 #### Settings
