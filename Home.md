@@ -10,4 +10,4 @@ titra has been orginally designed for [sandstorm](https://sandstorm.io). Unfortu
 * [Wekan integration](Wekan-integration)
 
 ### Using Titra
-* [My first Project](Your-first-Project) wip
+* [My first Project](Your-first-Project) WIP
