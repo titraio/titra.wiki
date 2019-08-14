@@ -62,3 +62,6 @@ Enter a symbol of a currency or similar. It changes the symbol behind the value 
 the most used currency symbols: $ ¥ £ € ¢ ¤
 
 ### Decimal precision
+With this setting you can regulate the number of decimal places for time values. It defines the number of digits after the comma. We recommend 2 decimal places.
+
+for example:  2 = .00 [450.00h] and 4 = .0000 [450.0000h]
