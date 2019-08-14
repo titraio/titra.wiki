@@ -1,3 +1,7 @@
+#### [Installation](https://github.com/faburem/titra/wiki/Settings)
+***
+
+
 #### [Settings](https://github.com/faburem/titra/wiki/Settings)
 * [User profile](https://github.com/faburem/titra/wiki/Settings#user-profil)
 * [User interface](https://github.com/faburem/titra/wiki/Settings#user-interface)
@@ -5,3 +9,5 @@
 * [Global settings ](https://github.com/faburem/titra/wiki/Settings#global-setting)
 * [Integrations](https://github.com/faburem/titra/wiki/Settings#integrations)
 * [Titra changelog](https://github.com/faburem/titra/wiki/Settings#titra-changelog)
+
+***
