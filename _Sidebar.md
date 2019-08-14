@@ -1,4 +1,4 @@
-Settings
+#### [Settings](https://github.com/faburem/titra/wiki/Settings)
 * [User profile](https://github.com/faburem/titra/wiki/Settings#user-profil)
 * [User interface](https://github.com/faburem/titra/wiki/Settings#user-interface)
 * [Time tracking](https://github.com/faburem/titra/wiki/Settings#time-tracking)
