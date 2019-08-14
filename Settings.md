@@ -55,7 +55,7 @@ Enter the number of hours per day - for example: 1 Day = 8 Hours
 ![globalset_Titra](https://user-images.githubusercontent.com/53935160/63017557-f8336380-be96-11e9-8a25-f27dfe7e093c.png)
 
 ### Cost Unit
-Enter a symbol of a currency or similar. It changes the symbol behind the value of the turnover.
+Enter a symbol of a currency or similar. It adds the symbol behind the value of the turnover.
 
 ![image](https://user-images.githubusercontent.com/53935160/63018257-ae4b7d00-be98-11e9-901f-7e0f262242e5.png)
 
