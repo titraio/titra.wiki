@@ -1,6 +1,7 @@
-#### [Installation](https://github.com/faburem/titra/wiki/Settings)
-***
+#### [Installation](https://github.com/faburem/titra/wiki/installation)
+* [Deploying with Docker](https://github.com/faburem/titra/wiki/deploying-with-docker)
 
+***
 
 #### [Settings](https://github.com/faburem/titra/wiki/Settings)
 * [User profile](https://github.com/faburem/titra/wiki/Settings#user-profil)
