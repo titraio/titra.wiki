@@ -1,4 +1,4 @@
-#### [visit titra.io](https://titra.io/)
+#### visit us on [titra.io](https://titra.io/)
 #### Installation
 * [Deploying with Docker](https://github.com/faburem/titra/wiki/deploying-with-docker)
 #### Settings
