@@ -8,7 +8,7 @@ titra has been orginally designed for [sandstorm](https://sandstorm.io). Unfortu
 ### Documentation
 #### Installation
 * [Deploying with Docker](deploying-with-docker)
-
+* [Try titra now](https://app.titra.io/)
 #### Configuration
 * [Settings](settings)
     * [User profile](https://github.com/faburem/titra/wiki/Settings#user-profil)
