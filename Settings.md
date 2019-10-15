@@ -93,6 +93,7 @@ Enter a Siwapp URL.
 
 #### Siwapp API Token 
 Generate your security token in you siwapp web application, on the 'My Account/API Token' section.
+
 ***
 
 # Titra changelog
