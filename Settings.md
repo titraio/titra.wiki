@@ -34,7 +34,7 @@ Titra has a darkmode. Choose the mode you want.
 
 # Time tracking
 
-![Asset 1_Titra](https://user-images.githubusercontent.com/53935160/63016252-768e0680-be93-11e9-83a5-75594969d599.png)
+![timetracking](https://user-images.githubusercontent.com/53935160/66834418-d8372380-ef5d-11e9-8810-b7bd51cf7b2b.png)
 
 ### Track time view
 Choose between "Day" and "Month" - presets the standard view for time tracking. "Day" shows the day tracking view and "Month" shows a calendar of the current month.
