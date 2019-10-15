@@ -42,6 +42,8 @@ Choose between "Day" and "Month" - presets the standard view for time tracking. 
 ### Time unit
 Choose between "Days" and "Hours" - If "Days" is selected, a new option becomes available - "Hours per day"
 
+![timetrackingday_Titra](https://user-images.githubusercontent.com/53935160/63017129-cb328100-be95-11e9-8d20-5abc35e1a747.png)
+
 ### Daily start of working time  
 Enter the time you start to work every day - for example: 08:00
 
