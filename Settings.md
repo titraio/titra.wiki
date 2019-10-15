@@ -36,17 +36,23 @@ Titra has a darkmode. Choose the mode you want.
 
 ![timetracking_settings](https://user-images.githubusercontent.com/53935160/66835207-66f87000-ef5f-11e9-8c7a-39606bd996e0.png)
 
-### Track time view
+### Default track time view  
 Choose between "Day" and "Month" - presets the standard view for time tracking. "Day" shows the day tracking view and "Month" shows a calendar of the current month.
-
 
 ### Time unit
 Choose between "Days" and "Hours" - If "Days" is selected, a new option becomes available - "Hours per day"
 
-![timetrackingday_Titra](https://user-images.githubusercontent.com/53935160/63017129-cb328100-be95-11e9-8d20-5abc35e1a747.png)
+### Daily start of working time  
+Enter the time you start to work every day - for example: 08:00
 
-### Hours per day
-Enter the number of hours per day - for example: 1 Day = 8 Hours
+### Daily break time  
+Enter the time when your break start every day - for example: 12:00 (for Lunch)
+
+### Default break duration (in hours)  
+Enter the duration of your break - for example: 1 = 60 minutes / 0.1 = 30 minutes
+
+### Regular work time  
+Enter the number of hours you work per day - for example: 1 Day = 8 Hours
 
 ***
 
