@@ -88,9 +88,11 @@ for example:  2 = .00 [450.00h] and 4 = .0000 [450.0000h]
 #### Enable the Wekan integration?
 [Tutorial for Wekan integration for Titra](https://github.com/faburem/titra/wiki/Wekan-integration)
 
-#### Siwapp 
-Description for Siwapp integration follows.
+#### Siwapp URL
+Enter a Siwapp URL.
 
+#### Siwapp API Token 
+Generate your security token in you siwapp web application, on the 'My Account/API Token' section.
 ***
 
 # Titra changelog
