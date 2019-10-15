@@ -46,7 +46,7 @@ Choose between "Days" and "Hours" - If "Days" is selected, a new option becomes 
 ![timetrackingday_Titra](https://user-images.githubusercontent.com/53935160/63017129-cb328100-be95-11e9-8d20-5abc35e1a747.png)
 
 ### Hours per day
-Enter the number of hours per day - for example: 1 Day = 8 Hours
+Enter the number of hours per day - for example: 1 working day = 8 hours
 
 
 ### Daily start of working time  
