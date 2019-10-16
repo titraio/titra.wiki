@@ -22,28 +22,29 @@
 
 ### How to set up the new project 
 
-* First click on the **New project** button [3]. The settings page will be opened. ⤵️
+▪️ First click on the **New project** button [3]. The settings page will be opened. ⤵️
 
 <img width="1088" alt="Screenshot 2019-10-16 at 13 10 20" src="https://user-images.githubusercontent.com/53935160/66921725-0f710780-f026-11e9-8cd9-e524387b4099.png">
 
 > 💬 The project will not be created until the settings are saved for the first time.
 
-* Add a **Name** for your project.
+▪️ Add a **Name** for your project.
 
-* Add a project **Description**.
+▪️ Add a project **Description**.
 
-* Set a custom **Color** to the project. Click colored button to open the color picker.
+▪️ Set a custom **Color** to the project. Click colored button to open the color picker.
 
-* Add a **Customer** to the project.
+▪️ Add a **Customer** to the project.
 
-* Set a **Rate($/hour)** to the project. _For example: 50$ per tracked hour._
+▪️ Set a **Rate($/hour)** to the project. _For example: 50$ per tracked hour._
 
-* Set a **Target/Budget** to the project. _For example: 1000 hours._
+▪️ Set a **Target/Budget** to the project. _For example: 1000 hours._
 
-* Press **Save** to create the Project. The project settings can be adjusted at any time. 
+▪️ Press **Save** to create the Project. The project settings can be adjusted at any time. 
 
-* The **Access rights** are displayed **after saving**. ⤵️
+▪️ The **Access rights** are displayed **after saving**.
+Add colleagues or co-workers to give them access to the project.
+Type in the e-mail of your contact and press the **Add** button. Repeat the process to add more contacts. ⤵️
+
 <img width="1088" alt="Screenshot 2019-10-16 at 13 13 12" src="https://user-images.githubusercontent.com/53935160/66925190-421dfe80-f02c-11e9-8d82-3e88ced5d8be.png">
 
-
-***
