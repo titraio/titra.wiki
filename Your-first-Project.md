@@ -3,18 +3,16 @@
 ### How to navigate and create a new project 
 <img width="1088" alt="Screenshot 2019-10-16 at 12 59 44" src="https://user-images.githubusercontent.com/53935160/66918971-bbafef80-f020-11e9-8e32-d0e9d5dbe2a8.png">
 
-**Top bar navigation** [1]
+**Top bar navigation** [1] At the moment, titra has three selection options:
++ **Track** opens the time tracking view
++ **Overview** opens the project overview with histogram and pie chart
++ **Details** opens the table view with detailed information and filter possibilities
 
-At the moment, titra has three selection options:
-* **Track** opens the time tracking view
-* **Overview** opens the project overview with histogram and pie chart
-* **Details** opens the table view with detailed information and filter possibilities
+> 💬 The colored underline below the navigation indicates which view you are currently in 
 
-**Settings** [2]
-* More information about the settings can be found [here](https://github.com/faburem/titra/wiki/settings)
+**Settings** [2] More information about the settings can be found [here](https://github.com/faburem/titra/wiki/settings)
 
-**New Project** [3]
-* Adds a new project and opens its options
+**New Project** [3] Adds a new project and opens its options
 
 *** 
 
@@ -24,8 +22,10 @@ At the moment, titra has three selection options:
 
 <img width="1088" alt="Screenshot 2019-10-16 at 13 10 20" src="https://user-images.githubusercontent.com/53935160/66921725-0f710780-f026-11e9-8cd9-e524387b4099.png">
 
-###### 💬 The project will not be created until the settings are saved for the first time
+> 💬 The project will not be created until the settings are saved for the first time
 
 * Add a **Name** for your project 
 * Add a project **Description** 
-* Add a custom **Color** to the project. Use the colored button to open the color picker or type in a Hex Color Code.
+* Set a custom **Color** to the project. Use the colored button to open the color picker or type in a Hex Color Code.
+* Add a customer to the project
+* Set a Rate ($/hour) to the project. For example: 50$ per tracked Hour.
