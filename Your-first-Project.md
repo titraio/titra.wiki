@@ -26,7 +26,7 @@
 
 * Add a project **Description**.
 
-* Set a custom **Color** to the project. Click colored button to open the color picker or type in a Hex Color Code.
+* Set a custom **Color** to the project. Click colored button to open the color picker.
 
 * Add a **customer** to the project.
 
