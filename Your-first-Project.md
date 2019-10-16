@@ -25,3 +25,7 @@ At the moment, titra has three selection options:
 <img width="1088" alt="Screenshot 2019-10-16 at 13 10 20" src="https://user-images.githubusercontent.com/53935160/66921725-0f710780-f026-11e9-8cd9-e524387b4099.png">
 
 ###### 💬 The project will not be created until the settings are saved for the first time
+
+* Add a **Name** for your project 
+* Add a project **Description** 
+* Add a custom **Color** to the project. Use the colored button to open the color picker or type in a Hex Color Code.
