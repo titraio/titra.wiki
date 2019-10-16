@@ -1,7 +1,7 @@
 
 ## Step 1 - A new project 👩🏼‍💻
 ### How to navigate and create a new project 
-<img width="1088" alt="Screenshot 2019-10-16 at 12 59 44" src="https://user-images.githubusercontent.com/53935160/66918971-bbafef80-f020-11e9-8e32-d0e9d5dbe2a8.png">
+
 
 **Top bar navigation** [1] At the moment, titra has three selection options:
 + **Track** - opens the time tracking view.
@@ -10,17 +10,21 @@
 
 **Settings** [2] More information about the settings can be found [here](https://github.com/faburem/titra/wiki/settings).
 
-**New Project** [3] Adds a new project and opens its options.
-
+<img width="1088" alt="Screenshot 2019-10-16 at 12 59 44" src="https://user-images.githubusercontent.com/53935160/66918971-bbafef80-f020-11e9-8e32-d0e9d5dbe2a8.png">
 
 > 💬 The colored underline below the navigation indicates which view you are currently in.
-*** 
+
+**New Project** [3] Adds a new project and opens its options.
+
+***
 
 ### How to set up the new project 
 
 * First click on the **New project** button [3]. The settings page will be opened. ⤵️
 
 <img width="1088" alt="Screenshot 2019-10-16 at 13 10 20" src="https://user-images.githubusercontent.com/53935160/66921725-0f710780-f026-11e9-8cd9-e524387b4099.png">
+
+> 💬 The project will not be created until the settings are saved for the first time.
 
 * Add a **Name** for your project.
 
@@ -34,7 +38,10 @@
 
 * Set a **Target/Budget** to the project. _For example: 1000 hours._
 
-* Press **Save** to create the Project. The project settings can be adjusted at any time.
+* Press **Save** to create the Project. The project settings can be adjusted at any time. 
 
-> 💬 The project will not be created until the settings are saved for the first time.
+* The **Access rights** are displayed **after saving**. ⤵️
+<img width="1088" alt="Screenshot 2019-10-16 at 13 13 12" src="https://user-images.githubusercontent.com/53935160/66925190-421dfe80-f02c-11e9-8d82-3e88ced5d8be.png">
+
+
 ***
