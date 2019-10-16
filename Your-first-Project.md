@@ -42,9 +42,26 @@
 
 ▪️ Press **Save** to create the Project. The project settings can be adjusted at any time. 
 
+
+***
+
+
 ▪️ The **Access rights** are displayed **after saving**.
 Add colleagues or co-workers to give them access to the project.
-Type in the e-mail of your contact and press the **Add** button. Repeat the process to add more contacts. ⤵️
+Type in the e-mail of your contact and press the **Add** button. Repeat the process to add more contacts. 
+
+To grant access to all users enable the check box ☑️ **Public project (visible to all users)** ⤵️
 
 <img width="1088" alt="Screenshot 2019-10-16 at 13 13 12" src="https://user-images.githubusercontent.com/53935160/66925190-421dfe80-f02c-11e9-8d82-3e88ced5d8be.png">
 
+> 💬 Dont forget to save your changes 😉
+
+***
+
+## Step 2 - Time tracking ⏱
+_tick, trick and track_
+
+### How to keep track and track time. 
+
+After creating a project... **WIP **
+<img width="1088" alt="Screenshot 2019-10-16 at 13 13 33" src="https://user-images.githubusercontent.com/53935160/66928308-75af5780-f031-11e9-9158-c812ffd04ac2.png">
