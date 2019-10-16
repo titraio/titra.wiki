@@ -18,7 +18,7 @@
 
 ### How to set up the new project 
 
-* First click on the new project button [3]. The settings page will be opened. ⤵️
+* First click on the **New project** button [3]. The settings page will be opened. ⤵️
 
 <img width="1088" alt="Screenshot 2019-10-16 at 13 10 20" src="https://user-images.githubusercontent.com/53935160/66921725-0f710780-f026-11e9-8cd9-e524387b4099.png">
 
@@ -28,7 +28,7 @@
 
 * Set a custom **Color** to the project. Click colored button to open the color picker.
 
-* Add a **customer** to the project.
+* Add a **Customer** to the project.
 
 * Set a **Rate($/hour)** to the project. _For example: 50$ per tracked hour._
 
