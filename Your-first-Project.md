@@ -4,9 +4,9 @@
 
 
 **Top bar navigation** [1] At the moment, titra has three selection options:
-+ Track - opens the time tracking view.
-+ Overview - opens the project overview with histogram and pie chart.
-+ Details - opens the table view with detailed information and filter possibilities.
++ Track  - opens the time tracking view.
++ Overview  - opens the project overview with histogram and pie chart.
++ Details  - opens the table view with detailed information and filter possibilities.
 
 **Settings** [2] More information about the settings can be found [here](https://github.com/faburem/titra/wiki/settings).
 
