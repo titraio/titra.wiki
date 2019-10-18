@@ -59,7 +59,6 @@ To grant access to all users enable the check box ☑️ **Public project (visib
 ***
 
 ## Step 2 - Time tracking ⏱
-_tick, trick and track_
 
 ### How to keep track and track time. 
 
