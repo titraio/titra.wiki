@@ -64,3 +64,6 @@ To grant access to all users enable the check box ☑️ **Public project (visib
 
 After creating a project there WIP
 <img width="1088" alt="Screenshot 2019-10-16 at 13 13 33" src="https://user-images.githubusercontent.com/53935160/66928308-75af5780-f031-11e9-9158-c812ffd04ac2.png">
+
+<img width="1088" alt="Screenshot 2019-10-16 at 13 19 37" src="https://user-images.githubusercontent.com/53935160/67204917-db735900-f40e-11e9-860e-1c4b4e31d71f.png">
+
