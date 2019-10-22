@@ -94,7 +94,7 @@ If you want a detailed calendar month view, select the month tab [1.1].
 
 Select a project from the **Project selection** [2].
 
-Choose existing or type in a new task by clicking in the **task textbox** [2].
+Choose existing or type in a new task by clicking in the **task textbox** [3].
 
 Type in the time for the task into the **workingtime textbox** [4].
 Use the **Start** time track button to stop your working time.
