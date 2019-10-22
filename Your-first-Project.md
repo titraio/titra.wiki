@@ -80,7 +80,7 @@ This changes as soon as we start to track time. ⤵️
 Select **Track** on the top main navigation or on the project panel of your desired project.
 The time recording view shows up. ⤵️
 
-img width="1088" alt="Screenshot 2019-10-16 at 13 19 37" src="https://user-images.githubusercontent.com/53935160/67204917-db735900-f40e-11e9-860e-1c4b4e31d71f.png">
+<img width="1088" alt="Screenshot 2019-10-16 at 13 19 37" src="https://user-images.githubusercontent.com/53935160/67204917-db735900-f40e-11e9-860e-1c4b4e31d71f.png">
 The **date section** [1] can be controlled in different ways. You can choose between **Day** and **Month** [1.1]. 
 If Day is selected you can select a day by clicking on the indicator buttons left and right [1.2] or clicking on the previous or following day. For example: Thu, 17.10.2019.
 
