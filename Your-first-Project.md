@@ -82,5 +82,11 @@ The time recording view shows up. ⤵️
 
 <img width="1088" alt="Screenshot 2019-10-16 at 13 19 37" src="https://user-images.githubusercontent.com/53935160/67204917-db735900-f40e-11e9-860e-1c4b4e31d71f.png">
 
-1. The calendar section can be controlled in different ways.
+1. 
+The calendar section can be controlled in different ways. You can choose between **Day** and **Month** [1.1]. 
+If Day is selected you can select a day by clicking on the indicator buttons left and right [1.2] or clicking on the previous or following day. For example: Thu, 17.10.2019.
+By clicking the highlighted date in the middle, you can type in a date or select the calendar button to pick a date. 
+
+<img width="1088" alt="Screenshot 2019-10-16 at 13 26 03" src="https://user-images.githubusercontent.com/53935160/67289814-7b001c80-f4df-11e9-88a4-211061066858.png">
+
 
