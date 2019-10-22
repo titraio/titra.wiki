@@ -72,8 +72,8 @@ This changes as soon as we start to track time. ⤵️
 
 * Select the **Track** button [1] to track time on this project.
 * Select the **Details** button [2] to open the details for this project.
-* If you are the owner of the project, select the **Edit** button [3] to open the project settings.
-* If you are the owner of the project, select the **Archive** button [4] to archive the project.
+* Select the **Edit** button [3] to open the project settings. (Project Owner only)
+* Select the **Archive** button [4] to archive the project. (Project Owner only)
 
 <img width="1088" alt="Screenshot 2019-10-16 at 13 19 37" src="https://user-images.githubusercontent.com/53935160/67204917-db735900-f40e-11e9-860e-1c4b4e31d71f.png">
 
