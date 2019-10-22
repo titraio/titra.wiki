@@ -62,7 +62,10 @@ To grant access to all users enable the check box ☑️ **Public project (visib
 
 ### How to keep track and track time. 
 
-After creating a project there WIP
+After creating a project, you will get an overview of the project and other options.
+
+Each project has its own **Project information** panel displaying information and progress.
+In this  ⤵️
 <img width="1088" alt="Screenshot 2019-10-16 at 13 13 33" src="https://user-images.githubusercontent.com/53935160/66928308-75af5780-f031-11e9-9158-c812ffd04ac2.png">
 
 <img width="1088" alt="Screenshot 2019-10-16 at 13 19 37" src="https://user-images.githubusercontent.com/53935160/67204917-db735900-f40e-11e9-860e-1c4b4e31d71f.png">
