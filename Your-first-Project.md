@@ -80,10 +80,16 @@ This changes as soon as we start to track time. ⤵️
 Select **Track** on the top main navigation or on the project panel of your desired project.
 The time recording view shows up. ⤵️
 
-<img width="1088" alt="Screenshot 2019-10-16 at 13 19 37" src="https://user-images.githubusercontent.com/53935160/67204917-db735900-f40e-11e9-860e-1c4b4e31d71f.png">
+img width="1088" alt="Screenshot 2019-10-16 at 13 19 37" src="https://user-images.githubusercontent.com/53935160/67204917-db735900-f40e-11e9-860e-1c4b4e31d71f.png">
 The **date section** [1] can be controlled in different ways. You can choose between **Day** and **Month** [1.1]. 
 If Day is selected you can select a day by clicking on the indicator buttons left and right [1.2] or clicking on the previous or following day. For example: Thu, 17.10.2019.
-By clicking the highlighted date in the middle [1.3], you can type in a date or select the calendar button to pick a date. If you want a detailed calendar month view, select the month tab [1.1].
+
+By clicking the highlighted date in the middle [1.3], you can type in a date or select the calendar button to pick a date. 
+
+<img width="1088" alt="Screenshot 2019-10-16 at 13 26 03" src="https://user-images.githubusercontent.com/53935160/67289814-7b001c80-f4df-11e9-88a4-211061066858.png">
+If you want a detailed calendar month view, select the month tab [1.1].
+
+<img width="1088" alt="Screenshot 2019-10-16 at 13 27 21" src="https://user-images.githubusercontent.com/53935160/67292204-0202c400-f4e3-11e9-9790-5ca857177e6a.png">
 
 Select a project from the **Project selection** [2].
 
@@ -96,6 +102,7 @@ Press **Save** to add the time for a task to the project.
 
 Example: _5 hours_ for Task _Delorean Modification_ at Project _Time Machine_
 
-<img width="1088" alt="Screenshot 2019-10-16 at 13 26 03" src="https://user-images.githubusercontent.com/53935160/67289814-7b001c80-f4df-11e9-88a4-211061066858.png">
+
+
 
 
