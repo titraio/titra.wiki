@@ -92,11 +92,11 @@ If you want a detailed calendar month view, select the month tab [1.1].
 
 <img width="1088" alt="Screenshot 2019-10-16 at 13 27 21" src="https://user-images.githubusercontent.com/53935160/67292204-0202c400-f4e3-11e9-9790-5ca857177e6a.png">
 
-Select a project from the **Project selection** [2].
+Select a project from the **Project selection** [[2]](https://github.com/faburem/titra/wiki/Your-first-Project#lets-start-to-track-time).
 
-Choose existing or type in a new task by clicking in the **task textbox** [3].
+Choose existing or type in a new task by clicking in the **task textbox** [[3]](https://github.com/faburem/titra/wiki/Your-first-Project#lets-start-to-track-time).
 
-Type in the time for the task into the **workingtime textbox** [4].
+Type in the time for the task into the **workingtime textbox** [[4]](https://github.com/faburem/titra/wiki/Your-first-Project#lets-start-to-track-time).
 Use the **Start** time track button to stop your working time.
 
 Press **Save** to add the time for a task to the project.
