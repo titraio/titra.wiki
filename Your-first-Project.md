@@ -65,8 +65,15 @@ To grant access to all users enable the check box ☑️ **Public project (visib
 After creating a project, you will get an overview of the project and other options.
 
 Each project has its own **Project information** panel displaying information and progress.
-In this  ⤵️
+In this case, we initially see only a small amount of information.
+This changes as soon as we start to track time. ⤵️
+
 <img width="1088" alt="Screenshot 2019-10-16 at 13 13 33" src="https://user-images.githubusercontent.com/53935160/66928308-75af5780-f031-11e9-9158-c812ffd04ac2.png">
+
+* Select the **Track** button [1] to track time on this project.
+* Select the **Details** button [2] to open the details for this project.
+* If you are the owner of the project, select the **Edit** button [3] to open the project settings.
+* If you are the owner of the project, select the **Archive** button [4] to archive the project.
 
 <img width="1088" alt="Screenshot 2019-10-16 at 13 19 37" src="https://user-images.githubusercontent.com/53935160/67204917-db735900-f40e-11e9-860e-1c4b4e31d71f.png">
 
