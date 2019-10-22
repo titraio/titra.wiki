@@ -101,7 +101,7 @@ Use the **Start** time track button to stop your working time.
 
 Press **Save** to add the time for a task to the project.
 
-Example: _5 hours_ for Task _Delorean Modification_ at Project _Time Machine_
+Example: _5 hours_ for Task _Delorean Modification_ to Project _Time Machine_
 
 
 
