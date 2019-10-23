@@ -124,6 +124,7 @@ Once you have added the tasks to your projects you will get additional informati
 <img width="1088" alt="Screenshot 2019-10-16 at 13 31 23" src="https://user-images.githubusercontent.com/53935160/67373732-645dd200-f580-11e9-8fa8-459c77387003.png"> 
 <img width="1088" alt="Screenshot 2019-10-16 at 13 30 56" src="https://user-images.githubusercontent.com/53935160/67373816-8ce5cc00-f580-11e9-9a68-1fa4289d8708.png">
 
+
 Use the calendar to get a monthly overview.  ⤵️
 
 <img width="1088" alt="Screenshot 2019-10-16 at 13 32 21" src="https://user-images.githubusercontent.com/53935160/67373954-c74f6900-f580-11e9-8677-449181d1fd95.png">
