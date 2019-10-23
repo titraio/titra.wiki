@@ -19,4 +19,4 @@ titra has been orginally designed for [sandstorm](https://sandstorm.io). Unfortu
    
 
 #### Using Titra
-* [My first Project](Your-first-Project) WIP
+* [My first Project](Your-first-Project)
