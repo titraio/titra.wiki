@@ -129,4 +129,9 @@ Use the calendar to get a monthly overview.  ⤵️
 
 <img width="1088" alt="Screenshot 2019-10-16 at 13 32 21" src="https://user-images.githubusercontent.com/53935160/67373954-c74f6900-f580-11e9-8677-449181d1fd95.png">
 
+***
+
+Use the **Details** view to get a better overview and more options. The task will be displayed in tables with filter, search, export/import, share and edit options. ⤵️
+<img width="1088" alt="Screenshot 2019-10-16 at 13 32 58" src="https://user-images.githubusercontent.com/53935160/67390620-51a5c600-f59d-11e9-88fc-b31067772a60.png">
+
 
