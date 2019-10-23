@@ -75,6 +75,8 @@ This changes as soon as we start to track time. ⤵️
 * Select the **Edit** button [3] to open the project settings. (Project Owner only)
 * Select the **Archive** button [4] to archive the project. (Project Owner only)
 
+***
+
 ### Lets start to track time. 
 
 Select **Track** on the top main navigation or on the project panel of your desired project.
@@ -85,7 +87,7 @@ The time recording view shows up. ⤵️
 The **date section** [1] can be controlled in different ways. You can choose between **Day** and **Month** [1.1]. 
 If Day is selected you can select a day by clicking on the indicator buttons left and right [1.2] or clicking on the previous or following day. For example: Thu, 17.10.2019.
 
-By clicking the highlighted date in the middle [1.3], you can type in a date or select the calendar button to pick a date. 
+By clicking the highlighted date in the middle [1.3], you can type in a date or select the calendar button to pick a date. 
 
 <img width="1088" alt="Screenshot 2019-10-16 at 13 26 03" src="https://user-images.githubusercontent.com/53935160/67289814-7b001c80-f4df-11e9-88a4-211061066858.png">
 If you want a detailed calendar month view, select the month tab [1.1].
@@ -103,7 +105,27 @@ Press **Save** to add the time for a task to the project.
 
 Example: _5 hours_ for Task _Delorean Modification_ to Project _Time Machine_
 
+***
+
+After saving you will get an overview of all tasks of the selected date. Click on the arrow to expand the view. It shows you all the tasks of the selected day. ⤵️
 
 
+
+<img width="1088" alt="Screenshot 2019-10-16 at 13 21 27" src="https://user-images.githubusercontent.com/53935160/67372652-86eeeb80-f57e-11e9-9f29-48d77c4448b1.png">
+
+From there you can **Edit** or **Delete** a existing task. ⤵️
+
+<img width="1088" alt="Screenshot 2019-10-16 at 13 27 07" src="https://user-images.githubusercontent.com/53935160/67373116-56f41800-f57f-11e9-969c-bf1cf6f780da.png">
+
+***
+
+Once you have added the tasks to your projects you will get additional information on the **Overview** page.  ⤵️
+
+<img width="1088" alt="Screenshot 2019-10-16 at 13 31 23" src="https://user-images.githubusercontent.com/53935160/67373732-645dd200-f580-11e9-8fa8-459c77387003.png"> 
+<img width="1088" alt="Screenshot 2019-10-16 at 13 30 56" src="https://user-images.githubusercontent.com/53935160/67373816-8ce5cc00-f580-11e9-9a68-1fa4289d8708.png">
+
+Use the calendar to get a monthly overview.  ⤵️
+
+<img width="1088" alt="Screenshot 2019-10-16 at 13 32 21" src="https://user-images.githubusercontent.com/53935160/67373954-c74f6900-f580-11e9-8677-449181d1fd95.png">
 
 
