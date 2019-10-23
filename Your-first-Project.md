@@ -106,6 +106,7 @@ Press **Save** to add the time for a task to the project.
 Example: _5 hours_ for Task _Delorean Modification_ to Project _Time Machine_
 
 ***
+### Overview and Details
 
 After saving you will get an overview of all tasks of the selected date. Click on the arrow to expand the view. It shows you all the tasks of the selected day. ⤵️
 
