@@ -15,8 +15,10 @@ titra has been orginally designed for [sandstorm](https://sandstorm.io). Unfortu
     * [Time tracking](https://github.com/faburem/titra/wiki/Settings#time-tracking)
     * [Global settings ](https://github.com/faburem/titra/wiki/Settings#global-setting)
     * [Integrations](https://github.com/faburem/titra/wiki/Settings#integrations) / [Wekan integration](Wekan-integration)
-    * [Titra changelog](https://github.com/faburem/titra/wiki/Settings#titra-changelog)
-   
+    * [titra changelog](https://github.com/faburem/titra/wiki/Settings#titra-changelog)
 
+#### RESTful API
+* [titra API documentation](https://kromitgmbh.github.io/titra/)
+   
 #### Using Titra
 * [My first Project](Your-first-Project)
