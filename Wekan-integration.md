@@ -14,6 +14,6 @@ The built-in Wekan integration of titra enables you to plan your project tasks i
 4. Paste the copied URL to the project Wekan integration field, click on "Check" to validate the URL
 [[https://user-images.githubusercontent.com/11456790/71977402-fe94f400-3218-11ea-9d9c-a84c12e28b68.png|alt=validate Wekan URL]]
 5. If the provided URL is valid and can be reached from titra, the available lists will be retrieved from Wekan. Select the list you want to use as source for time-tracking and click on "Save".
-[[https://user-images.githubusercontent.com/11456790/71977812-10c36200-321a-11ea-80b8-2e95820fae8d.png|alt=Select Wekan list]]
+[[https://user-images.githubusercontent.com/11456790/71977908-54b66700-321a-11ea-9809-6ed9d68a95bc.png|alt=Select Wekan list]]
 6. Verify the Wekan integration works by searching for a card in the track time view
 [[/images/titra_track_time.png|alt=Verify Wekan integration]]
