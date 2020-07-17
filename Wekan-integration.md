@@ -9,8 +9,9 @@ The built-in Wekan integration of titra enables you to plan your project tasks i
 [[/images/titra_enable_wekan_integration.png|alt=Enable Wekan integration]]
 2. Edit the project you want to link to a Wekan board
 [[/images/titra_edit_project.png|alt=Edit titra project]]
-3. Copy the "Export board" URL from Wekan
-[[/images/wekan_export_url.png|alt=Export Wekan board]]
+3. Click on "Export board" in the Wekan board menu
+4. In the submenu Right click on "Export board to JSON" to copy the Wekan board URL
+[[https://user-images.githubusercontent.com/11456790/87809202-485f3680-c85b-11ea-9f12-8396a08d8407.png|alt=Export Wekan board]]
 4. Paste the copied URL to the project Wekan integration field, click on "Check" to validate the URL
 [[https://user-images.githubusercontent.com/11456790/71977402-fe94f400-3218-11ea-9d9c-a84c12e28b68.png|alt=validate Wekan URL]]
 5. If the provided URL is valid and can be reached from titra, the available lists will be retrieved from Wekan. Select the list you want to use as source for time-tracking and click on "Save".
