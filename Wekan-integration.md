@@ -4,6 +4,8 @@ The built-in Wekan integration of titra enables you to plan your project tasks i
 1. A titra environment (preferable secured over HTTPS) e.g. [app.titra.io](https://app.titra.io)
 2. A Wekan environment (preferable secured over HTTPS). Attention, if the environments are served from different hosts, make sure the Access-Control-Allow-Origin header is set to allow access from the the titra environment.
 
+For 2. this is in particular the CORS environment variables of Wekan, to enable CORS for all domains you can use the following settings: CORS=*, CORS_ALLOW_HEADERS=Authorization. More details can be found in the corresponding Wekan [documentation](https://github.com/wekan/wekan/blob/1617577378fc17ca09fd3ef34f24e02c2889aa9f/docker-compose.yml#L295-L301).
+
 ## How to enable and configure the Wekan integration in titra
 1. Enable the Wekan integration in titra
 [[/images/titra_enable_wekan_integration.png|alt=Enable Wekan integration]]
