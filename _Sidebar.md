@@ -2,3 +2,4 @@
 
 #### Using Titra
 * [My first Project](https://github.com/faburem/titra/wiki/Your-first-Project)
+* [Wekan integration](https://github.com/kromitgmbh/titra/wiki/Wekan-integration)
